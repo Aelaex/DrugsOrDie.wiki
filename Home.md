@@ -1,12 +1,12 @@
 Welcome to the DrugsOrDie wiki!
 ## Daten der Patien.
-*  **PatientenID**
+*  **PatientenID** 
 ***
 
-*  PLZ;
-*  _Wohnort_
-*  Straße
-*  Name
+*  PLZ :int
+*  _Wohnort_ :string
+*  Straße :string
+*  Name :
 *  Vorname
 *  Gerbursttag
 *  Geschlecht
