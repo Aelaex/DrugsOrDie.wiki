@@ -29,6 +29,7 @@ Behandlungsliste:
 * ambulant/vorort
 * String behandlung
 * Medikament
+* Benutzung pro Tag
 * Dauer
 
 Medikamentenliste:
