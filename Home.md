@@ -11,9 +11,9 @@ Welcome to the DrugsOrDie wiki!
 *  Gerburstag :Datetime
 *  Geschlecht :string
 *  Telefon :string
-*  Vorekranugen : 
+*  Vorerkrankungen : List<> Vorerkrankungen
 *  Letzterbekanterstatus : string
-*  Allergien : 
+*  Allergien : List<> Allergien
 *  nächster Besuch : Datetime
 *  _Kostengesamt_ : double
 *  _Patienbesuche_gesamt_ :int
@@ -28,7 +28,7 @@ Welcome to the DrugsOrDie wiki!
 * Einliferungs-Staus-> cABCDE Problem :String
 * GrundDesBesuches :string
 * Dauer de Besuches :TimeSpan
-* _Symtome Liste_
+* _Symtome Liste_ :List<> Symptome
 * _Behndlung Vorort Liste_ :List<> Behandlung
 * _Behandlung Ambulant Liste_ :List<> Behandlung
 * _Matrialverbauch Liste_ :List<> Medikamente
