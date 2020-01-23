@@ -7,21 +7,23 @@ Welcome to the DrugsOrDie wiki!
 *  Vorname
 *  Gerbursttag
 *  Geschlecht
+*  Telefon
 *  Vorekranugen
 *  Letzterbekanterstatus
 *  Alergien
 *  nächster Besuch
 *  _Kostengesamt_
-*  _Patienbesuche_
+*  _Patienbesuche_gesamt_
 *  _letzter_patientenbesuch_
-
+*  _Liste_Patientenbesuche_
 ## Patienbesuch Forms 
 * Zeitstempel;
 * Einliferungs-Staus-> cABCDE Problem
+* GrundDesBesuches
 * Symtome Liste
-* Behndlung Vorort Liste
-* Behandlung Ambulant Liste
-* MAtrialverbauch Liste
+* _Behndlung Vorort Liste_
+* _Behandlung Ambulant Liste_
+* _MAtrialverbauch Liste_
 * Dauer de Besuches
 * Kosten
 
@@ -35,4 +37,4 @@ Behandlungsliste:
 Medikamentenliste:
 * Bezeichnung 
 * Kosten pro Verschreibung
-* Anzahl_Benutzung
+* Anzahl_maximale_Benutzung
