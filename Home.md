@@ -51,3 +51,21 @@ Welcome to the DrugsOrDie wiki!
 * Bezeichnung :string
 * Kosten pro Verschreibung :double
 * Anzahl_maximale_Benutzung :int
+
+## Symptomliste:
+* ** SymptomID**
+* PatientenID
+***
+bezeichnung :string
+
+## Allergienliste:
+* ** AllergienID**
+* PatinetenID
+***
+bezeichnung :string
+
+## Vorerkrankunsliste:
+* **VorerkrankungID**
+* PatientenID
+***
+bezeichnung :string
