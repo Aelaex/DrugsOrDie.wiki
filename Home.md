@@ -35,7 +35,7 @@ Welcome to the DrugsOrDie wiki!
 * Dauer de Besuches
 * Kosten
 
-Behandlungsliste:
+## Behandlungsliste:
 * **BehandlungsID**
 * PatientenbesuchsID
 * MedikamentenID
@@ -45,7 +45,7 @@ Behandlungsliste:
 * Benutzung pro Tag
 * Dauer
 
-Medikamentenliste:
+## Medikamentenliste:
 * **MedikamentenID**
 ***
 
