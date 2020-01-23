@@ -44,6 +44,7 @@ Welcome to the DrugsOrDie wiki!
 * String behandlung
 * Benutzung pro Tag
 * Dauer
+* Anzahl Medikamente
 
 ## Medikamentenliste:
 * **MedikamentenID**
