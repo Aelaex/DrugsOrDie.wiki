@@ -11,10 +11,10 @@ Welcome to the DrugsOrDie wiki!
 *  Gerburstag :Datetime
 *  Geschlecht :string
 *  Telefon :string
-*  Vorerkrankungen : List<> Vorerkrankungen
-*  Letzterbekanterstatus : string
-*  Allergien : List<> Allergien
 *  nächster Besuch : Datetime
+*  Letzterbekanterstatus : string
+*  _Vorerkrankungen : List<> Vorerkrankungen_
+*  _Allergien : List<> Allergien_
 *  _Kostengesamt_ : double
 *  _Patienbesuche_gesamt_ :int
 *  _Liste_Patientenbesuche_ : List<> Patientenbesuche
