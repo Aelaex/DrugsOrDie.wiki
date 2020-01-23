@@ -1,6 +1,8 @@
 Welcome to the DrugsOrDie wiki!
 ## Daten der Patien.
 *  **PatientenID**
+***
+
 *  PLZ;
 *  _Wohnort_
 *  Straße
@@ -34,13 +36,19 @@ Welcome to the DrugsOrDie wiki!
 * Kosten
 
 Behandlungsliste:
+* **BehandlungsID**
+* PatientenbesuchsID
+* MedikamentenID
+***
 * ambulant/vorort
 * String behandlung
-* Medikament
 * Benutzung pro Tag
 * Dauer
 
 Medikamentenliste:
+* **MedikamentenID**
+***
+
 * Bezeichnung 
 * Kosten pro Verschreibung
 * Anzahl_maximale_Benutzung
