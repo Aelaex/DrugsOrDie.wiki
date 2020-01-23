@@ -1,7 +1,7 @@
 Welcome to the DrugsOrDie wiki!
 ## Daten der Patien.
 *  PLZ;
-*  Stadt
+*  _Stadt_
 *  Straße;
 *  Name;
 *  Vorname;
@@ -11,7 +11,7 @@ Welcome to the DrugsOrDie wiki!
 *  Letzterbekanterstatus
 *  (Alergien;)
 *  **_Kostengesamt_**
-*  Patienbesuche
+*  _Patienbesuche_
 
 ## Patienbesuch Forms 
 * Zeitstempel;
@@ -22,4 +22,5 @@ Welcome to the DrugsOrDie wiki!
 * Behandlung Ambulant
 * ->Medzin verschreiben
 * MAtrialverbauch Liste
+* Dauer de Besuches
 * Kosten
