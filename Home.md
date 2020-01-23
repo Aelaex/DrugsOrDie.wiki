@@ -1,15 +1,16 @@
 Welcome to the DrugsOrDie wiki!
 ## Daten der Patien.
 *  PLZ;
-*  _Stadt_
-*  Straße;
-*  Name;
-*  Vorname;
-*  Gerbursttag;
-*  Gesclecht;
-*  Vorekranugen;
+*  _Wohnort_
+*  Straße
+*  Name
+*  Vorname
+*  Gerbursttag
+*  Geschlecht
+*  Vorekranugen
 *  Letzterbekanterstatus
-*  (Alergien;)
+*  Alergien
+*  nächster Besuch
 *  _Kostengesamt_
 *  _Patienbesuche_
 *  _letzter_patientenbesuch_
@@ -18,9 +19,18 @@ Welcome to the DrugsOrDie wiki!
 * Zeitstempel;
 * Einliferungs-Staus-> cABCDE Problem
 * Symtome Liste
-* Behndlung Vorort
-* Behandlung Ambulant
-* ->Medzin verschreiben
+* Behndlung Vorort Liste
+* Behandlung Ambulant Liste
 * MAtrialverbauch Liste
 * Dauer de Besuches
+* Kosten
+
+Behandlungsliste:
+* ambulant/vorort
+* String behandlung
+* Medikament
+* Dauer
+
+Medikamentenliste:
+* Bezeichnung
 * Kosten
