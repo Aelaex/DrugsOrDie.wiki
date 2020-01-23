@@ -8,48 +8,46 @@ Welcome to the DrugsOrDie wiki!
 *  Straße :string
 *  Name :string
 *  Vorname :string
-*  Gerbursttag :
-*  Geschlecht
-*  Telefon
-*  Vorekranugen
-*  Letzterbekanterstatus
-*  Alergien
-*  nächster Besuch
-*  _Kostengesamt_
-*  _Patienbesuche_gesamt_
-*  _letzter_patientenbesuch_
-*  _Liste_Patientenbesuche_
+*  Gerburstag :Datetime
+*  Geschlecht :string
+*  Telefon :string
+*  Vorekranugen : 
+*  Letzterbekanterstatus : string
+*  Allergien : 
+*  nächster Besuch : Datetime
+*  _Kostengesamt_ : double
+*  _Patienbesuche_gesamt_ :int
+*  _Liste_Patientenbesuche_ : List<> Patientenbesuche
 
 ## Patienbesuch Forms 
 * **PatientenbesuchsID**
 * PatientenID
 ***
 
-* Zeitstempel;
-* Einliferungs-Staus-> cABCDE Problem
-* GrundDesBesuches
-* Symtome Liste
-* _Behndlung Vorort Liste_
-* _Behandlung Ambulant Liste_
-* _MAtrialverbauch Liste_
-* Dauer de Besuches
-* Kosten
+* Zeitstempel:DateTime
+* Einliferungs-Staus-> cABCDE Problem :String
+* GrundDesBesuches :string
+* Dauer de Besuches :TimeSpan
+* _Symtome Liste_
+* _Behndlung Vorort Liste_ :List<> Behandlung
+* _Behandlung Ambulant Liste_ :List<> Behandlung
+* _Matrialverbauch Liste_ :List<> Medikamente
+* _Kosten_ :double
 
 ## Behandlungsliste:
 * **BehandlungsID**
 * PatientenbesuchsID
 * MedikamentenID
 ***
-* ambulant/vorort
-* String behandlung
-* Benutzung pro Tag
-* Dauer
-* Anzahl Medikamente
+* ambulant/vorort :string
+* behandlung :string
+* Benutzung pro Tag :double
+* Dauer in Tage :int 
+* AnzahlErhalteneMedikamente :int
 
 ## Medikamentenliste:
 * **MedikamentenID**
 ***
-
-* Bezeichnung 
-* Kosten pro Verschreibung
-* Anzahl_maximale_Benutzung
+* Bezeichnung :string
+* Kosten pro Verschreibung :double
+* Anzahl_maximale_Benutzung :int
