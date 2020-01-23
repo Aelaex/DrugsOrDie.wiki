@@ -32,5 +32,6 @@ Behandlungsliste:
 * Dauer
 
 Medikamentenliste:
-* Bezeichnung
-* Kosten
+* Bezeichnung 
+* Kosten pro Verschreibung
+* Anzahl_Benutzung
