@@ -10,13 +10,12 @@ Welcome to the DrugsOrDie wiki!
 *  Vorekranugen;
 *  Letzterbekanterstatus
 *  (Alergien;)
-*  **_Kostengesamt_**
+*  _Kostengesamt_
 *  _Patienbesuche_
 
 ## Patienbesuch Forms 
 * Zeitstempel;
-* Einliferungs-Staus
-* -> cABCDE Problem
+* Einliferungs-Staus-> cABCDE Problem
 * Symtome Liste
 * Behndlung Vorort
 * Behandlung Ambulant
