@@ -12,6 +12,7 @@ Welcome to the DrugsOrDie wiki!
 *  (Alergien;)
 *  _Kostengesamt_
 *  _Patienbesuche_
+*  _letzter_patientenbesuch_
 
 ## Patienbesuch Forms 
 * Zeitstempel;
