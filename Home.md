@@ -1,5 +1,6 @@
 Welcome to the DrugsOrDie wiki!
 ## Daten der Patien.
+*  **PatientenID**
 *  PLZ;
 *  _Wohnort_
 *  Straße
@@ -16,7 +17,12 @@ Welcome to the DrugsOrDie wiki!
 *  _Patienbesuche_gesamt_
 *  _letzter_patientenbesuch_
 *  _Liste_Patientenbesuche_
+
 ## Patienbesuch Forms 
+* **PatientenbesuchsID**
+* PatientenID
+***
+
 * Zeitstempel;
 * Einliferungs-Staus-> cABCDE Problem
 * GrundDesBesuches
