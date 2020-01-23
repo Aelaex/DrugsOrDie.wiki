@@ -28,8 +28,7 @@ Welcome to the DrugsOrDie wiki!
 * GrundDesBesuches :string
 * Dauer de Besuches :TimeSpan
 * _Symtome Liste_ :List<> Symptome
-* _Behndlung Vorort Liste_ :List<> Behandlung
-* _Behandlung Ambulant Liste_ :List<> Behandlung
+* _get_BehandlungsListe_ :List<> Behandlung (als Option nur vor ort/nur ambulant/alle)
 * _Matrialverbauch Liste_ :List<> Medikamente
 * _Kosten_ :double
 
