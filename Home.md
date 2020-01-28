@@ -6,6 +6,7 @@ Welcome to the DrugsOrDie wiki!
 *  PLZ :int
 *  _Wohnort_ :string
 *  Straße :string
+*  Hausnummer :string
 *  Name :string
 *  Vorname :string
 *  Gerburstag :Datetime
