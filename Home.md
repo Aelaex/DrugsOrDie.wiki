@@ -53,7 +53,7 @@ Welcome to the DrugsOrDie wiki!
 
 ## Symptomliste:
 * ** SymptomID**
-* PatientenID
+* PatientenbesuchsID
 ***
 bezeichnung :string
 
