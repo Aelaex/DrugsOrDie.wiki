@@ -24,7 +24,7 @@ Welcome to the DrugsOrDie wiki!
 * **PatientenbesuchsID**
 * PatientenID
 ***
-* Zeitstempel:DateTime
+* Einlieferungszeitpunkt:DateTime
 * Einliferungs-Staus-> cABCDE Problem :String
 * GrundDesBesuches :string
 * Dauer de Besuches :TimeSpan
