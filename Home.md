@@ -9,7 +9,7 @@ Welcome to the DrugsOrDie wiki!
 *  Hausnummer :string
 *  Name :string
 *  Vorname :string
-*  Gerburstag :Datetime
+*  Gerburstag :Date
 *  Geschlecht :string
 *  Telefon :string
 *  nächster Besuch : Datetime
